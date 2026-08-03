@@ -1,0 +1,38 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Package manager lockfiles (keeping only pnpm-lock.yaml)
+package-lock.json
+yarn.lock
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+.vscode
+
+# AI / editor tool configs
+.cursor
+.claude
+.windsurf
+.agents
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Prisma generated client
+/app/generated/prisma
