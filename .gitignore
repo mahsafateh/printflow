@@ -36,3 +36,5 @@ logs
 
 # Prisma generated client
 /app/generated/prisma
+
+.pnpm-store
