@@ -17,6 +17,7 @@ useHead({ title: 'Queue' })
         title="Print queue"
         description="Queued, printing, succeeded, and failed jobs will appear here with status transitions and filament consumption."
         icon="i-lucide-list-ordered"
+        badge="Coming in a future slice"
       />
     </template>
   </UDashboardPanel>

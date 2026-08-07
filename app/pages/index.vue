@@ -20,6 +20,7 @@ useHead({ title: 'Dashboard' })
         title="Stats dashboard"
         description="Total print hours, failure rate, and most-used filament will live here once CRUD and queue flows are wired up."
         icon="i-lucide-chart-column"
+        badge="Coming in a future slice"
       />
     </template>
   </UDashboardPanel>
