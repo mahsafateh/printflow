@@ -3,6 +3,7 @@ defineProps<{
   title: string
   description: string
   icon?: string
+  badge?: string
 }>()
 </script>
 
@@ -22,9 +23,10 @@ defineProps<{
       </p>
     </div>
     <UBadge
+      v-if="badge"
       color="neutral"
       variant="subtle"
-      label="Coming in a future slice"
+      :label="badge"
     />
   </div>
 </template>

@@ -17,6 +17,7 @@ useHead({ title: 'Filaments' })
         title="Filament inventory"
         description="Track material, color, and remaining weight in grams — with low-stock alerts as spools run down."
         icon="i-lucide-cylinder"
+        badge="Coming in a future slice"
       />
     </template>
   </UDashboardPanel>

@@ -2,7 +2,9 @@
 export default defineNuxtConfig({
   modules: [
     '@nuxt/eslint',
-    '@nuxt/ui'
+    '@nuxt/ui',
+    '@pinia/nuxt',
+    'nuxt-auth-utils'
   ],
 
   devtools: {
@@ -10,6 +12,16 @@ export default defineNuxtConfig({
   },
 
   css: ['~/assets/css/main.css'],
+
+  runtimeConfig: {
+    oauth: {
+      google: {
+        clientId: '',
+        clientSecret: '',
+        redirectURL: ''
+      }
+    }
+  },
 
   compatibilityDate: '2026-06-30',
 
